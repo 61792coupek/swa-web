@@ -1,8 +1,17 @@
 ### Vlastní web - Průvodce F1
-### Co v souboru najdete:
-* **Strukturovaný přehled:** Všech 10 podstránek (Domů, Historie, Týmy a monoposty, Jezdci, Šampionát, Okruhy, Technika, O mně, Právní informace a Kontakt) je přehledně popsáno v odrážkách.
-* **Technické detaily:** Sekce pro použité technologie (HTML5, CSS3, JS).
-* **Instrukce k instalaci:** Základní příkazy pro klonování repozitáře.
-* **Sekce pro autora:** Místo, kam můžete doplnit své jméno a název školy.
+## O projektu
+Vybral jsem si toto téma, protože mi je velice blízké a zajímám se o něj již delší dobu. Cílem bylo vytvořit přehledný a informativní web, který pokrývá klíčové aspekty této problematiky.
 
-**Tip:** Nezapomeňte v souboru nahradit texty v hranatých závorkách (např. `[Tvoje Jméno]`) svými skutečnými údaji předtím, než jej nahrajete na GitHub. Pokud budete chtít do README přidat i náhledy (screenshoty) webu, stačí do textu přidat zápis `![Popis obrázku](cesta/k/obrazku.png)`.
+## Struktura webu
+Webová stránka obsahuje následujících 10 podstránek:
+
+1.  **Domů** – Úvodní rozcestník projektu.
+2.  **Historie** – Přehled nejdůležitějších milníků a vývoje.
+3.  **Týmy a monoposty** – Detaily o stájích a monopostech.
+4.  **Jezdci** – Cesta do F1 a co to obnáší.
+5.  **Šampionát** – Jak funguje šampionát F1.
+6.  **Okruhy** – Informace o místech konání závodů.
+7.  **Technika** – Technické vymoženosti posledních let.
+8.  **O mně** – Informace o mně.
+9.  **Právní informace** – Autorská práva a zdroje.
+10. **Kontakt** – Kontaktní formulář pro dotazy. (vytvořen přes php, aby byl kontaktní formulář funkční.)
